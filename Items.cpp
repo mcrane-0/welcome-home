@@ -299,7 +299,7 @@ void Items::note2( GameState& state)
             "I dont think it's wise."});
             aniItem.centeredTyping({"After all, what's left for us to go back to?", 
             "Isn't that the reason we left?"});
-            aniItem.centeredTyping({"Some were bored, some where unhappy.", 
+            aniItem.centeredTyping({"Some were bored, some were unhappy.", 
             "Some wanted a temporary retreat,", 
             "others had never intended for it to be temporary at all."});
             aniItem.centeredTyping({"The fact remains, we cannot operate this ship without a full crew.", 
@@ -312,7 +312,7 @@ void Items::note2( GameState& state)
                 "I dont think it's wise.", 
                 "After all, what's left for us to go back to?", 
                 "Isn't that the reason we left?", 
-                "Some were bored, some where unhappy.", 
+                "Some were bored, some were unhappy.", 
                 "Some wanted a temporary retreat,", 
                 "others had never intended for it to be temporary at all.", 
                 "The fact remains, we cannot operate this ship without a full crew.", 
@@ -422,7 +422,7 @@ void Items::note3( GameState& state)
             aniItem.printTextScreen({"612 days since... leaving.",
             "It's become very quiet around here.",
             "It seems everybody wanted to go Home.",
-            "One by one, more and more of my companions simply... disappeared."
+            "One by one, more and more of my companions simply... disappeared.",
             "Sometimes, I stand at the mouth of the hallway and shout,",
             "just to hear another voice.",
             "I keep having the same dream.",
