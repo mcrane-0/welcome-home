@@ -1,3 +1,12 @@
+#ifdef _WIN32
+#include <windows.h>
+#elif defined(__APPLE__) || defined(__linux__)
+#include <termios.h>
+#include <unistd.h>
+#include <cstdio>
+#endif
+
+
 #include <iostream>
 #include <string>
 #include <vector>
@@ -8,13 +17,6 @@
 #include "GameState.h"
 #include "Items.h"
 
-#ifdef _WIN32
-#include <windows.h>
-#elif defined(__APPLE__) || defined(__linux__)
-#include <termios.h>
-#include <unistd.h>
-#include <cstdio>
-#endif
 
 
 using namespace std;
