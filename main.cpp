@@ -63,6 +63,7 @@ int main() {
 	Items items;
 
 
+    ani.setEcho(true);
     rooms.intro();
 	items.noteIntro(stateMain);
 	bool flag = true;
